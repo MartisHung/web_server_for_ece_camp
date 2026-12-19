@@ -2,7 +2,7 @@
 
 Zig 0.16 寫的 HTTP 檔案伺服器。原始資料放 `shared_files/`,以壓縮包形式傳輸,
 **在瀏覽器端解壓**、重新打包成一顆 `.zip` 給 client 下載。
-給社會學分審查用 這份專案是因為 T2-503 不支援file-broadcasting 所以利用嘞zig語言撰寫嘞簡單得web-server讓學生可以簡單得利用"http://ServerIP抓取:server_port"抓取
+- 給社會學分審查用 這份專案是因為 T2-503 不支援file-broadcasting 所以利用嘞zig語言撰寫嘞簡單得web-server讓學生可以簡單得利用"http://ServerIP抓取:server_port"抓取
 ## 執行
 
 ```bash
